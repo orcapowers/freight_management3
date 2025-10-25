@@ -1,0 +1,10 @@
+{
+  "label": "Freight Management",
+  "category": "Modules",
+  "public": 1,
+  "sequence_id": 1,
+  "for_user": "",
+  "content": "{\n  \"type\": \"cards\",\n  \"cards\": [\n    {\"label\": \"Jobs\", \"doctype\": \"Job\"},\n    {\"label\": \"Delivery Trips\", \"doctype\": \"Delivery Trip\"},\n    {\"label\": \"Shipment Costs\", \"doctype\": \"Shipment Cost\"},\n    {\"label\": \"Freight Quotations\", \"doctype\": \"Freight Quotation\"},\n    {\"label\": \"Delivery Note Summary\", \"report\": \"Delivery Note Summary\"}\n  ]\n}",
+  "doctype": "Workspace",
+  "name": "Freight Management"
+}

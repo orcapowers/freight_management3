@@ -1,0 +1,14 @@
+[project]
+name = "freight_management"
+version = "0.1.0"
+description = "Freight & logistics workflow for ERPNext"
+authors = [{ name="Orca Powers", email="support@orcapowers.example" }]
+readme = "README.md"
+license = { file = "license.txt" }
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[project.urls]
+Home = "https://github.com/orcapowers/freight_management"

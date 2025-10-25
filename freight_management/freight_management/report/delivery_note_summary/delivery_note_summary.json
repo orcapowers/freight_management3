@@ -1,0 +1,9 @@
+{
+  "doctype": "Report",
+  "report_name": "Delivery Note Summary",
+  "ref_doctype": "Delivery Note",
+  "is_standard": "Yes",
+  "report_type": "Script Report",
+  "module": "Freight Management",
+  "name": "Delivery Note Summary"
+}

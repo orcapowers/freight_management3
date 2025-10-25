@@ -1,0 +1,52 @@
+{
+  "doctype": "DocType",
+  "name": "Job Container",
+  "module": "Freight Management",
+  "custom": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "container_no",
+      "label": "Container No",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "container_size",
+      "label": "Container Size",
+      "fieldtype": "Select",
+      "options": "20FT\\n40FT\\n40FT HC"
+    },
+    {
+      "fieldname": "seal_no",
+      "label": "Seal No",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "gross_weight",
+      "label": "Gross Weight",
+      "fieldtype": "Float"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Stock User",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "Accounts User",
+      "read": 1
+    }
+  ]
+}
